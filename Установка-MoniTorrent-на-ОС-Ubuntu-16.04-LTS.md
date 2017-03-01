@@ -38,9 +38,9 @@
 
 `echo "/opt/monitorrent/start.sh" >> /etc/rc.local`
 
-Теперь можем запустить МТ 
+Чтобы запустить МТ выполните
 
-`python3.5 server.py &` либо `./start.sh`
+`python3.5 server.py &` , либо `./start.sh`
 
 Теперь можно зайти на веб-интерфейс МТ - ВашIPадрес:6687 
 
