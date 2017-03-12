@@ -29,11 +29,11 @@
 
 `nano start.sh`
 
-> `#!/bin/bash`
-
-> `cd /opt/monitorrent/`
-
-> `/usr/bin/python3.5 server.py &`
+```
+#!/bin/bash
+cd /opt/monitorrent/
+/usr/bin/python3.5 server.py &
+```
 
 После чего даем файлу права на выполнение и прописываем путь к нему в /etc/rc.local
 
