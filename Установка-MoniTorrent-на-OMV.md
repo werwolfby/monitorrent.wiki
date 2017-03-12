@@ -43,3 +43,16 @@
 `python server.py`
 
 На этом установка MoniTorrent закончена.
+
+Добавим MoniTorrent в автозагрузку:
+
+Создаем файл start.sh в /root/ c содержанием:
+`#!/bin/bash`
+
+`cd /root/monitorrent/`
+
+`python server.py &`
+
+Затем дописываем в /etc/rc.local:
+
+`echo "/root/start.sh" >> /etc/rc.local`
