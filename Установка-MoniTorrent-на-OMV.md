@@ -28,7 +28,7 @@
 
 `pyenv install 3.6.0`
 
-Создаем виртуальное окружения для peynv:
+Создаем виртуальное окружения для pyenv:
 
 `pyenv virtualenv 3.6.0 monitorrent`
 
