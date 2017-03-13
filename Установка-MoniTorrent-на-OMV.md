@@ -79,5 +79,5 @@ chmod +x autostart.sh
 
 Добавим его в `/etc/rc.local` из консоли:
 ```
-echo "/root//monitorrent/autostart.sh" >> /etc/rc.local
+echo "/root/monitorrent/autostart.sh" >> /etc/rc.local
 ```
