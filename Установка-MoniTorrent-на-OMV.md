@@ -9,7 +9,7 @@
 ---
 Подготовительный этап:
 
-Управлять версиями python будем с помощью утилиту [pyenv][pyenv_repo]. Ставим нужные нам пакеты для корректной установки утилиты и дальнейшей сборки python из исходников:
+Управлять версиями python будем с помощью утилиты [pyenv][pyenv_repo]. Ставим необходимые пакеты для ее корректной установки и дальнейшей сборки python из исходников:
 
 ```
 apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev xz-utils
@@ -44,7 +44,7 @@ pyenv 3.6.0 monitorrent
 
 Теперь можно переходить к запуску самого [MT][mt_repo].
 
-Выкачиваем [последний релиз](https://github.com/werwolfby/monitorrent/releases/latest) и распаковываем его (пример: `~/monitorent`).
+Выкачиваем [последний релиз][mt_latest_zip] и распаковываем его (пример: `~/monitorent`).
 
 Устанавливаем для этой папки локальный virtualenv, который мы создали ранее:
 ```
@@ -77,7 +77,7 @@ python server.py &
 chmod +x autostart.sh
 ```
 
-Добавим его в `/etc/rc.local`:
+Добавим его в `/etc/rc.local` из консоли:
 ```
 echo "/root/start.sh" >> /etc/rc.local
 ```
