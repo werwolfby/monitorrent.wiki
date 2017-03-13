@@ -12,7 +12,7 @@
 Управлять версиями python будем с помощью утилиты [pyenv][pyenv_repo]. Ставим необходимые пакеты для ее корректной установки и дальнейшей сборки python из исходников:
 
 ```
-apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev xz-utils php5-curl curl
+apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev xz-utils php5-curl curl git
 ```
 Устанавливаем сам [pyenv][pyenv_repo] и обновляем его:
 ```
