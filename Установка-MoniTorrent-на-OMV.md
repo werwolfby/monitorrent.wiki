@@ -63,7 +63,7 @@ python server.py
 
 ---
 
-Для автоматического запуска сервеар при старте системы создадим отдельный скрипт и добавим его в `/etc/rc.local`.
+Для автоматического запуска сервера при старте системы создадим отдельный скрипт и добавим его в `/etc/rc.local`.
 
 Скрипт для запуска `autostart.sh`(для удобства, поместим его в папку `~/monitorrent`):
 ```
@@ -79,5 +79,5 @@ chmod +x autostart.sh
 
 Добавим его в `/etc/rc.local` из консоли:
 ```
-echo "/root/start.sh" >> /etc/rc.local
+echo "/root//monitorrent/autostart.sh" >> /etc/rc.local
 ```
