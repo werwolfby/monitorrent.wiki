@@ -25,6 +25,10 @@ export PATH="/root/.pyenv/bin:$PATH"
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
 ```
+Подтягиваем изменения:
+```
+source .bashrc
+```
 Далее ставим последнюю версию python (3.6.0 на момент написания):
 ```
 pyenv install 3.6.0
