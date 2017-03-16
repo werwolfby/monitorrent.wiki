@@ -2,8 +2,8 @@
 [pyenv_wiki]: https://github.com/pyenv/pyenv/wiki
 [mt_latest_zip]: https://api.github.com/repos/werwolfby/monitorrent/zipball
 [mt_repo]: https://github.com/werwolfby/monitorrent
----
 
+---
 Для удобной работы с файловой системой (распаковка архивов, создание папок и т.п.) через GUI можно использовать WinSCP или FileZilla.
 
 Исходная система:
