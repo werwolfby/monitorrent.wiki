@@ -14,7 +14,7 @@
 ![](http://i.imgur.com/YQtpoti.jpg)
 ![](http://i.imgur.com/t93ciUG.jpg)
 
-Для получения chat_id переходим по ссылке https://api.telegram.org/botТокенВыданныйBotFather/getUpdates
+Для получения chat_id переходим по ссылке https://api.telegram.org/bot[ТокенВыданныйBotFather]/getUpdates
 
 ![](http://i.imgur.com/9RbCqt8.jpg)
 
