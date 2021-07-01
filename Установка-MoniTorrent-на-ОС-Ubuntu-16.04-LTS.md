@@ -22,7 +22,7 @@
 
 `unzip monitorrent-1.1.2.zip`
 
-`pip3.5 install -r requirements.txt`
+`pip3 install -r requirements.txt`
 
 ## Автозапуск `monitorrent` при запуске системы 
 предлагаю создать start.sh и записать в него следующие строки :
@@ -32,7 +32,7 @@
 ```
 #!/bin/bash
 cd /opt/monitorrent/
-/usr/bin/python3.5 server.py &
+/usr/bin/python3 server.py &
 ```
 
 После чего даем файлу права на выполнение и прописываем путь к нему в /etc/rc.local
